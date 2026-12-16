@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230317-EB62-EarlierConsecutiveSumAvoidanceBoundsUpperDensityByHalf",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6ef0ab05394419b0422e08e38b00a8dcf5d1b1ceaa05224c28541649f8de4e16",
+      "source": {
+        "revision": "e0b7b1ccc904f0d8c44e8d7b5afce2021863a1fd",
+        "path": "README.md",
+        "sha256": "8914d834c3d078ba6da63ffc4d5854ccef6a13edef5a945ce81912914463da18",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 4, page 43, the paragraph after equation (20), the conjectured one-half bound on the upper density of the infinite sequence.",
+        "prior_credit": "Paul Erdős proposed the one-half upper-density bound. Róbert Freud refuted it by constructing an infinite sequence with upper density nineteen thirty-sixths."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the upper asymptotic density of every sequence satisfying the assumptions at most one half? Set $A(x)=\\#\\{n\\ge 1:a_n\\le x\\}$. The conjectured bound is\n\n$$\\limsup_{x\\to\\infty}\\frac{A(x)}{x}\\le\\frac12.$$",
+          "title": "Erdős’s conjectured one-half bound on upper density when earlier consecutive sums are excluded",
+          "value": "This fixes the exact upper-density threshold and the infinite-sequence condition for checking Freud’s counterexample."
+        },
+        "zh": {
+          "statement": "满足这些假设的每个序列的上渐近密度是否至多为二分之一？令 $A(x)=\\#\\{n\\ge 1:a_n\\le x\\}$。猜测的上界为\n\n$$\\limsup_{x\\to\\infty}\\frac{A(x)}{x}\\le\\frac12.$$",
+          "title": "埃尔德什关于排除此前连续项之和的序列的二分之一上密度界猜想",
+          "value": "这个命题固定了上密度的确切阈值和无穷序列的条件，可据此核对弗洛伊德的反例。"
+        }
+      }
+    }
+  }
 }
